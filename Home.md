@@ -17,8 +17,5 @@ There is no installable app available for iOS yet. However, the app can be acces
 # Guide
 
 ## Landing Page (Map Tab)
-<table>
-<tr>
-<td>
-<div> ![](http://mrcelleb.com/img/netstark/landingpage.png) </div>
-</td><td>The landing page features a map, and marker that indicates your current location on the map.</td></tr></table>
+![](http://mrcelleb.com/img/netstark/landingpage.png)
+The landing page features a map, and marker that indicates your current location on the map.
