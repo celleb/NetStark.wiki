@@ -11,7 +11,9 @@ You can use NetStark to find mobile base stations across the country.
 There is no installable app available for iOS yet. However, the app can be accessed on iOS devices using [Ionic View](https://view.ionic.io).
 
 `Download and install Ionic View`
+
 `Register for Ionic View`
+
 `Open Ionic View and use this code: 2827FD74`
 
 # Guide
