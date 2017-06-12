@@ -18,4 +18,6 @@ There is no installable app available for iOS yet. However, the app can be acces
 
 ## Landing Page (Map Tab)
 ![](http://mrcelleb.com/img/netstark/landingpage.png)
-The landing page features a map, and marker that indicates your current location on the map.
+ | The landing page features a map, and marker that indicates your current location on the map.
+At the bottom of the page is three boxes that show the latency, download speed and upload speed respectively of your current location.
+
