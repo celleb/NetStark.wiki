@@ -1,5 +1,5 @@
-# NetStark
-
+#  NetStark
+/Applications/XAMPP/xamppfiles/htdocs/bond/src/assets/icon/favicon.ico
 NetStark is a mobile application for testing and comparing broadband internet performance based on locations. The data is crowdsourced from NetStark users. 
 You can use NetStark to find mobile base stations across the country.
 
@@ -18,6 +18,5 @@ There is no installable app available for iOS yet. However, the app can be acces
 # Guide
 
 ## Landing Page (Map Tab)
-
 
 
