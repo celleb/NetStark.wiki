@@ -28,6 +28,9 @@ At the top of the page is the filter bar, use the filter bar to filter the resul
 
 **Use the left round button to recenter the map to your current location.**
 
-**Use the right round button show performance comparison base on mobile network operators in that location.**
+**Use the right round button to show the performance comparison based on mobile network operators in that location.**
 
-**DOUBLE TAP in on the map to view the performance of the selected mobile network in that location.**
+**DOUBLE TAP on the map to view the performance of the selected mobile network in that location.**
+
+**Use the layer button at the bottom-right of the page to change the map layers and to turn the base station's layer's on or off.**
+
