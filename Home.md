@@ -18,6 +18,16 @@ There is no installable app available for iOS yet. However, the app can be acces
 
 ## Landing Page (Map Tab)
 ![](http://mrcelleb.com/img/netstark/landingpage.png)
- | The landing page features a map, and marker that indicates your current location on the map.
-At the bottom of the page is three boxes that show the latency, download speed and upload speed respectively of your current location.
 
+The landing page features a map, and marker that indicates your current location on the map.
+At the bottom of the page is three boxes that show the average latency, download speed and upload speed respectively of your current location.
+
+At the top of the page is the filter bar, use the filter bar to filter the results by mobile network operator, network technology and radius.
+
+**The radius input is used to control the coverage area in meters included in the results displayed at the bottom.**
+
+**Use the left round button to recenter the map to your current location.**
+
+**Use the right round button show performance comparison base on mobile network operators in that location.**
+
+**DOUBLE TAP in on the map to view the performance of the selected mobile network in that location.**
