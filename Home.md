@@ -16,7 +16,9 @@ There is no installable app available for iOS yet. However, the app can be acces
 
 # Guide
 
-## Landing Page (Map Tab)
+Use the navigation bar at the bottom to switch between the different screens or pages of the app.
+
+## Landing Screens (Map Tab)
 ![](http://mrcelleb.com/img/netstark/landingpage.png)
 
 The landing page features a map, and marker that indicates your current location on the map.
@@ -34,3 +36,20 @@ At the top of the page is the filter bar, use the filter bar to filter the resul
 
 **Use the layer button at the bottom-right of the page to change the map layers and to turn the base station's layer's on or off.**
 
+** Click on a base station to view it's info. Click on the locate to go to map that can route you to that base station's location.**
+
+## Speed Test Screen
+![](http://mrcelleb.com/img/netstark/speedtest.png)
+
+Use the speed test to test the performance of your internet connection, and contribute the data used to show network performance.
+
+To run a speed test press the start button and wait for the speed test to complete.
+
+On Android devices you will be able to see the signal power and cellid of the base station you are connected to.
+
+## History Screen
+![](http://mrcelleb.com/img/netstark/history.png)
+
+The history screen shows 15 of your previous test.
+
+Press on the map pin to go to the location where the speed test was done.
